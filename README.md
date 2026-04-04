@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ### My mission 🚀 
 
-- I am a software engineer with high aspirations and an entrepeneurial spirit  <br/>
+- I am a software / AI engineer with high aspirations and an entrepeneurial spirit  <br/>
 - I am currently working for Avalanche and HippoNotes    <br/>
 - Reach out to me if you need any small or large scale projects completed <br/>
 - Drop me a message on linkedin or send me an email <br/>
@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 ### Always learning, Always growing 📚
 
 - I am always looking to aquire new skills and learn new things <br/>
-- I am currently working on internalising fundamental software engineering concepts <br/>
+- I am currently learning agentic engineering and workflows <br/>
 - I have a deep interest in everything AI <br/>
 
 
